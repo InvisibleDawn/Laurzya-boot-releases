@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "notes": "### Nouveautés\n- SXM Boot devient Laurzya Boot, avec le style de Laurzya Mail (fond bleu, thème clair et sombre)\n- Paquets .deb (Debian) et .rpm (Fedora)\n- Barre d'outils : préparer une clé, voir ce qui est sur la clé, ajouter une ISO, journal, à propos\n- Mises à jour directement depuis l'application\n### Sécurité\n- Mise à jour vérifiée par empreinte avant installation\n### Corrections\n- Préparer une clé qui a déjà Ventoy prévient que ses ISO seront effacées",
+  "version": "1.0.1",
+  "notes": "### Nouveautés\n- Laurzya Boot parle aussi espagnol : boutons FR / EN / ES en haut à droite\n- Au premier lancement, la langue de l'ordinateur est choisie automatiquement",
   "deb": {
-    "file": "1.0.0/laurzya-boot_1.0.0_amd64.deb",
-    "sha256": "cd833a1ff317cc743f40a2e712b6b32c7628cb22c4639fa156dbaf41038099fd"
+    "file": "1.0.1/laurzya-boot_1.0.1_amd64.deb",
+    "sha256": "458a91bf48701143f7190d00923684b644a054439ddb9a74d4111cf96ef54818"
   },
   "rpm": {
-    "file": "1.0.0/laurzya-boot-1.0.0-1.x86_64.rpm",
-    "sha256": "f3429e60a83e91ae2cbfb0b4f8ed71e11c6535d5296234ee99120607f4d822f4"
+    "file": "1.0.1/laurzya-boot-1.0.1-1.x86_64.rpm",
+    "sha256": "06c1c912e460654652908420a86fa94ef1573797045717edba60ee1d8ad07d89"
   }
 }
