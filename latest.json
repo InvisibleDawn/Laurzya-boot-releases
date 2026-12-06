@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
-  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
-  "notes_en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
-  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones.",
+  "version": "1.0.3",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le même manchot Tux que Laurzya PDF, avec l'objet de l'application. Aucun changement de fonction.",
+  "notes_en": "### What’s new\n- New logo and icon: the same Tux penguin as Laurzya PDF, with the app’s own object. No functional changes.",
+  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el mismo pingüino Tux que Laurzya PDF, con el objeto propio de la aplicación. Sin cambios de funciones.",
   "deb": {
-    "file": "1.0.2/laurzya-boot_1.0.2_amd64.deb",
-    "sha256": "4f6e66df68f3fb35c415b92b19ef658e0cca5138636110c06806ac0daeaa2eef"
+    "file": "1.0.3/laurzya-boot_1.0.3_amd64.deb",
+    "sha256": "86833be375456eaec586eb2b14ed8aadc39967e62a37875cd052c63635bcffaa"
   }
 }
