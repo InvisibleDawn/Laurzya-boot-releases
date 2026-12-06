@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le même manchot Tux que Laurzya PDF, avec l'objet de l'application. Aucun changement de fonction.",
-  "notes_en": "### What’s new\n- New logo and icon: the same Tux penguin as Laurzya PDF, with the app’s own object. No functional changes.",
-  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el mismo pingüino Tux que Laurzya PDF, con el objeto propio de la aplicación. Sin cambios de funciones.",
+  "version": "1.0.4",
+  "notes": "### Nouveautés\n- Nouveau bouton Contact : ouvre ta messagerie sur un message pour contact@laurzya.com.",
+  "notes_en": "### What’s new\n- New Contact button: opens your mail app on a new message to contact@laurzya.com.",
+  "notes_es": "### Novedades\n- Nuevo botón Contacto: abre tu correo con un mensaje nuevo para contact@laurzya.com.",
   "deb": {
-    "file": "1.0.3/laurzya-boot_1.0.3_amd64.deb",
-    "sha256": "86833be375456eaec586eb2b14ed8aadc39967e62a37875cd052c63635bcffaa"
+    "file": "1.0.4/laurzya-boot_1.0.4_amd64.deb",
+    "sha256": "05c1ef97e005fbf2097d2b887ac3e6754f436012421c6060321b5b1ca3b42b8f"
   }
 }
