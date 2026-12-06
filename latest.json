@@ -1,12 +1,10 @@
 {
-  "version": "1.0.1",
-  "notes": "### Nouveautés\n- Laurzya Boot parle aussi espagnol : boutons FR / EN / ES en haut à droite\n- Au premier lancement, la langue de l'ordinateur est choisie automatiquement",
+  "version": "1.0.2",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
+  "notes_en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
+  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones.",
   "deb": {
-    "file": "1.0.1/laurzya-boot_1.0.1_amd64.deb",
-    "sha256": "458a91bf48701143f7190d00923684b644a054439ddb9a74d4111cf96ef54818"
-  },
-  "rpm": {
-    "file": "1.0.1/laurzya-boot-1.0.1-1.x86_64.rpm",
-    "sha256": "06c1c912e460654652908420a86fa94ef1573797045717edba60ee1d8ad07d89"
+    "file": "1.0.2/laurzya-boot_1.0.2_amd64.deb",
+    "sha256": "4f6e66df68f3fb35c415b92b19ef658e0cca5138636110c06806ac0daeaa2eef"
   }
 }
