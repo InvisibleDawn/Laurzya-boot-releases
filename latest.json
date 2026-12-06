@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "notes": "### Nouveautés\n- Nouveau bouton Contact : ouvre ta messagerie sur un message pour contact@laurzya.com.",
-  "notes_en": "### What’s new\n- New Contact button: opens your mail app on a new message to contact@laurzya.com.",
-  "notes_es": "### Novedades\n- Nuevo botón Contacto: abre tu correo con un mensaje nuevo para contact@laurzya.com.",
+  "version": "1.0.5",
+  "notes": "### Nouveautés\n- Le bouton Contact devient une icône enveloppe à côté du bouton des mises à jour.",
+  "notes_en": "### What’s new\n- The Contact button is now an envelope icon next to the update button.",
+  "notes_es": "### Novedades\n- El botón Contacto es ahora un icono de sobre junto al botón de actualizaciones.",
   "deb": {
-    "file": "1.0.4/laurzya-boot_1.0.4_amd64.deb",
-    "sha256": "05c1ef97e005fbf2097d2b887ac3e6754f436012421c6060321b5b1ca3b42b8f"
+    "file": "1.0.5/laurzya-boot_1.0.5_amd64.deb",
+    "sha256": "7ca0cc2baec1347b6d462da32c81f43b223a004085d354c9e4ab800173bf8b97"
   }
 }
