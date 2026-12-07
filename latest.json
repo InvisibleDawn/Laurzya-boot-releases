@@ -1,10 +1,14 @@
 {
-  "version": "1.0.5",
-  "notes": "### Nouveautés\n- Le bouton Contact devient une icône enveloppe à côté du bouton des mises à jour.",
-  "notes_en": "### What’s new\n- The Contact button is now an envelope icon next to the update button.",
-  "notes_es": "### Novedades\n- El botón Contacto es ahora un icono de sobre junto al botón de actualizaciones.",
+  "version": "1.1.0",
+  "notes": "### Nouveautés\n- Laurzya Boot existe maintenant pour Windows 10 / 11.\n- Double confirmation avant d'effacer une clé, et seules les clés USB sont proposées (jamais le disque du système).",
+  "notes_en": "### What’s new\n- Laurzya Boot is now available for Windows 10 / 11.\n- Double confirmation before erasing a drive, and only USB drives are offered (never the system disk).",
+  "notes_es": "### Novedades\n- Laurzya Boot ya está disponible para Windows 10 / 11.\n- Doble confirmación antes de borrar una memoria y solo se ofrecen unidades USB (nunca el disco del sistema).",
   "deb": {
-    "file": "1.0.5/laurzya-boot_1.0.5_amd64.deb",
-    "sha256": "7ca0cc2baec1347b6d462da32c81f43b223a004085d354c9e4ab800173bf8b97"
+    "file": "1.1.0/laurzya-boot_1.1.0_amd64.deb",
+    "sha256": "4f89e6bcd8cfbc5a8669765d4abdd192d80b2e9254ecd25d53604e96867e5f1b"
+  },
+  "exe": {
+    "file": "1.1.0/laurzya-boot_1.1.0_x64-setup.exe",
+    "sha256": "4adc930029eacecae063e7710b2e93095b21fa82cc1df7e93a3bacad8de1a18b"
   }
 }

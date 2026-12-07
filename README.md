@@ -1,15 +1,18 @@
 # Laurzya Boot
 
 Créateur de clé USB multiboot de la gamme [Laurzya](https://laurzya.com) : une seule clé pour démarrer
-Debian, Fedora, Linux Mint, Ubuntu MATE, CachyOS, GParted… ou tes propres ISO. Debian et Fedora.
+Debian, Fedora, Linux Mint, Ubuntu MATE, CachyOS, GParted… ou tes propres ISO. Debian, Fedora et Windows.
 
-Dernière version : **1.0.1** (français, anglais, espagnol). L'application se met ensuite à jour toute seule.
+Dernière version : **1.1.0** (français, anglais, espagnol ; nouveau : Windows 10 / 11). L'application se met ensuite à jour toute seule.
 
 **Debian / Laurzya Linux**
 ```
 wget https://raw.githubusercontent.com/InvisibleDawn/Laurzya-boot-releases/main/laurzya-boot_latest_amd64.deb
 sudo apt install ./laurzya-boot_latest_amd64.deb
 ```
+
+**Windows 10 / 11** : [laurzya-boot_latest_x64-setup.exe](https://raw.githubusercontent.com/InvisibleDawn/Laurzya-boot-releases/main/laurzya-boot_latest_x64-setup.exe)
+(installateur non signé : SmartScreen > Informations complémentaires > Exécuter quand même).
 
 **Fedora**
 ```
