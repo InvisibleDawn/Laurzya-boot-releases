@@ -1,14 +1,10 @@
 {
-  "version": "1.1.0",
-  "notes": "### Nouveautés\n- Laurzya Boot existe maintenant pour Windows 10 / 11.\n- Double confirmation avant d'effacer une clé, et seules les clés USB sont proposées (jamais le disque du système).",
-  "notes_en": "### What’s new\n- Laurzya Boot is now available for Windows 10 / 11.\n- Double confirmation before erasing a drive, and only USB drives are offered (never the system disk).",
-  "notes_es": "### Novedades\n- Laurzya Boot ya está disponible para Windows 10 / 11.\n- Doble confirmación antes de borrar una memoria y solo se ofrecen unidades USB (nunca el disco del sistema).",
+  "version": "1.1.1",
+  "notes": "### Nouveautés\n- Ubuntu MATE passe à la version LTS 24.04.5 (supportée plus longtemps).\n- CachyOS mis à jour (261123).",
+  "notes_en": "### What’s new\n- Ubuntu MATE now uses the LTS release 24.04.5 (longer support).\n- CachyOS updated (261123).",
+  "notes_es": "### Novedades\n- Ubuntu MATE pasa a la versión LTS 24.04.5 (soporte más largo).\n- CachyOS actualizado (261123).",
   "deb": {
-    "file": "1.1.0/laurzya-boot_1.1.0_amd64.deb",
-    "sha256": "4f89e6bcd8cfbc5a8669765d4abdd192d80b2e9254ecd25d53604e96867e5f1b"
-  },
-  "exe": {
-    "file": "1.1.0/laurzya-boot_1.1.0_x64-setup.exe",
-    "sha256": "4adc930029eacecae063e7710b2e93095b21fa82cc1df7e93a3bacad8de1a18b"
+    "file": "1.1.1/laurzya-boot_1.1.1_amd64.deb",
+    "sha256": "fdae7fc8b389d0601de7da71e4f911951c995cbcfaec1fb1e7c9e495a9031e04"
   }
 }
