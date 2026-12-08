@@ -1,10 +1,10 @@
 {
-  "version": "1.2.2",
-  "notes": "### Nouveautés\n- Fenêtre « Compte local » : rappel du plan B si Windows 11 affiche quand même l'écran du compte Microsoft (Maj + F10, puis start ms-cxh:localonly).",
-  "notes_en": "### What’s new\n- “Local account” window: reminder of plan B if Windows 11 still shows the Microsoft account screen (Shift + F10, then start ms-cxh:localonly).",
-  "notes_es": "### Novedades\n- Ventana «Cuenta local»: recordatorio del plan B si Windows 11 muestra igualmente la pantalla de la cuenta de Microsoft (Mayús + F10, luego start ms-cxh:localonly).",
+  "version": "1.2.3",
+  "notes": "### Changement\n- L'option « Compte local » pour Windows est retirée : Windows 11 demande toujours un compte Microsoft malgré elle.",
+  "notes_en": "### Change\n- The Windows “Local account” option has been removed: Windows 11 still asks for a Microsoft account despite it.",
+  "notes_es": "### Cambio\n- Se ha retirado la opción «Cuenta local» de Windows: Windows 11 sigue pidiendo una cuenta de Microsoft a pesar de ella.",
   "deb": {
-    "file": "1.2.2/laurzya-boot_1.2.2_amd64.deb",
-    "sha256": "0d04cc2ea7410851655616f14f25fdf14812d9908030dc06dabdf2e8277ed97c"
+    "file": "1.2.3/laurzya-boot_1.2.3_amd64.deb",
+    "sha256": "1c3238f1dcfc1e7aa1703b04de947356cb3e41affbe401bac09b4f3ef4a785f3"
   }
 }
