@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
-  "notes": "### Correction\n- Compte local Windows : le fichier de réponses est maintenant choisi automatiquement au démarrage (Ventoy affichait un menu, et Windows pouvait démarrer sans le compte local). Pour une ISO déjà sur la clé : « Sur la clé » > « Compte local » > Valider à nouveau.",
-  "notes_en": "### Fix\n- Windows local account: the answer file is now selected automatically at boot (Ventoy showed a menu, so Windows could start without the local account). For an ISO already on the drive: “On the drive” > “Local account” > Confirm again.",
-  "notes_es": "### Corrección\n- Cuenta local de Windows: el archivo de respuestas ahora se elige automáticamente al arrancar (Ventoy mostraba un menú y Windows podía arrancar sin la cuenta local). Para una ISO que ya está en la memoria: «En la memoria» > «Cuenta local» > Aceptar de nuevo.",
+  "version": "1.2.2",
+  "notes": "### Nouveautés\n- Fenêtre « Compte local » : rappel du plan B si Windows 11 affiche quand même l'écran du compte Microsoft (Maj + F10, puis start ms-cxh:localonly).",
+  "notes_en": "### What’s new\n- “Local account” window: reminder of plan B if Windows 11 still shows the Microsoft account screen (Shift + F10, then start ms-cxh:localonly).",
+  "notes_es": "### Novedades\n- Ventana «Cuenta local»: recordatorio del plan B si Windows 11 muestra igualmente la pantalla de la cuenta de Microsoft (Mayús + F10, luego start ms-cxh:localonly).",
   "deb": {
-    "file": "1.2.1/laurzya-boot_1.2.1_amd64.deb",
-    "sha256": "44072e291d235c326f916c84a5c9499e339ff7b9ddcfea0a24a97335c5e6f66c"
+    "file": "1.2.2/laurzya-boot_1.2.2_amd64.deb",
+    "sha256": "0d04cc2ea7410851655616f14f25fdf14812d9908030dc06dabdf2e8277ed97c"
   }
 }
