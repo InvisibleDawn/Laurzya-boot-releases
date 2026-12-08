@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "notes": "### Nouveautés\n- Ubuntu MATE passe à la version LTS 24.04.5 (supportée plus longtemps).\n- CachyOS mis à jour (261123).",
-  "notes_en": "### What’s new\n- Ubuntu MATE now uses the LTS release 24.04.5 (longer support).\n- CachyOS updated (261123).",
-  "notes_es": "### Novedades\n- Ubuntu MATE pasa a la versión LTS 24.04.5 (soporte más largo).\n- CachyOS actualizado (261123).",
+  "version": "1.2.0",
+  "notes": "### Nouveautés\n- Windows sans compte Microsoft : en ajoutant une ISO Windows 10 ou 11, tu peux créer un compte local (nom + mot de passe facultatif).\n- Bouton « Compte local » dans « Sur la clé » pour les ISO Windows déjà présentes.\n- Sur certaines versions récentes de Windows 11, Microsoft peut quand même afficher l'écran du compte.",
+  "notes_en": "### What’s new\n- Windows without a Microsoft account: when you add a Windows 10 or 11 ISO, you can create a local account (name + optional password).\n- “Local account” button in “On the drive” for Windows ISOs already there.\n- On some recent Windows 11 builds, Microsoft may still show the account screen.",
+  "notes_es": "### Novedades\n- Windows sin cuenta de Microsoft: al añadir una ISO de Windows 10 u 11 puedes crear una cuenta local (nombre + contraseña opcional).\n- Botón «Cuenta local» en «En la memoria» para las ISO de Windows ya presentes.\n- En algunas versiones recientes de Windows 11, Microsoft aún puede mostrar la pantalla de la cuenta.",
   "deb": {
-    "file": "1.1.1/laurzya-boot_1.1.1_amd64.deb",
-    "sha256": "fdae7fc8b389d0601de7da71e4f911951c995cbcfaec1fb1e7c9e495a9031e04"
+    "file": "1.2.0/laurzya-boot_1.2.0_amd64.deb",
+    "sha256": "9fce43ca0ac67667c37405ddb868c73b0d5d84217f3f860873509d2de1cf2f7a"
   }
 }
