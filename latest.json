@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "notes": "### Nouveautés\n- Windows sans compte Microsoft : en ajoutant une ISO Windows 10 ou 11, tu peux créer un compte local (nom + mot de passe facultatif).\n- Bouton « Compte local » dans « Sur la clé » pour les ISO Windows déjà présentes.\n- Sur certaines versions récentes de Windows 11, Microsoft peut quand même afficher l'écran du compte.",
-  "notes_en": "### What’s new\n- Windows without a Microsoft account: when you add a Windows 10 or 11 ISO, you can create a local account (name + optional password).\n- “Local account” button in “On the drive” for Windows ISOs already there.\n- On some recent Windows 11 builds, Microsoft may still show the account screen.",
-  "notes_es": "### Novedades\n- Windows sin cuenta de Microsoft: al añadir una ISO de Windows 10 u 11 puedes crear una cuenta local (nombre + contraseña opcional).\n- Botón «Cuenta local» en «En la memoria» para las ISO de Windows ya presentes.\n- En algunas versiones recientes de Windows 11, Microsoft aún puede mostrar la pantalla de la cuenta.",
+  "version": "1.2.1",
+  "notes": "### Correction\n- Compte local Windows : le fichier de réponses est maintenant choisi automatiquement au démarrage (Ventoy affichait un menu, et Windows pouvait démarrer sans le compte local). Pour une ISO déjà sur la clé : « Sur la clé » > « Compte local » > Valider à nouveau.",
+  "notes_en": "### Fix\n- Windows local account: the answer file is now selected automatically at boot (Ventoy showed a menu, so Windows could start without the local account). For an ISO already on the drive: “On the drive” > “Local account” > Confirm again.",
+  "notes_es": "### Corrección\n- Cuenta local de Windows: el archivo de respuestas ahora se elige automáticamente al arrancar (Ventoy mostraba un menú y Windows podía arrancar sin la cuenta local). Para una ISO que ya está en la memoria: «En la memoria» > «Cuenta local» > Aceptar de nuevo.",
   "deb": {
-    "file": "1.2.0/laurzya-boot_1.2.0_amd64.deb",
-    "sha256": "9fce43ca0ac67667c37405ddb868c73b0d5d84217f3f860873509d2de1cf2f7a"
+    "file": "1.2.1/laurzya-boot_1.2.1_amd64.deb",
+    "sha256": "44072e291d235c326f916c84a5c9499e339ff7b9ddcfea0a24a97335c5e6f66c"
   }
 }
