@@ -6,5 +6,9 @@
   "deb": {
     "file": "1.2.3/laurzya-boot_1.2.3_amd64.deb",
     "sha256": "1c3238f1dcfc1e7aa1703b04de947356cb3e41affbe401bac09b4f3ef4a785f3"
+  },
+  "exe": {
+    "file": "1.2.3/laurzya-boot_1.2.3_x64-setup.exe",
+    "sha256": "07f7ba37ac54ec405be805c3f982fb27f4960c76ca462603aa24d400882fdd2c"
   }
 }
